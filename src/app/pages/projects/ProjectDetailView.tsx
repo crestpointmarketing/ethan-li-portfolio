@@ -2,8 +2,9 @@ import { Link } from 'react-router';
 import type { Project, ProjectRef } from '@shared/projectSchema';
 import { BlockRenderer } from '../../components/project-blocks/BlockRenderer';
 import { SpeakWisePosters } from '../../components/SpeakWisePosters';
-import { ResearchPublicationCard } from '../../components/ResearchSection';
+import { ResearchPublicationCard, ResearchUpdates } from '../../components/ResearchSection';
 import { MediaCoverage } from '../../components/MediaCoverage';
+import { speakwiseDemo } from '../../content/speakwisePublication';
 
 /**
  * Pure presentational project detail page. Takes fully-formed data as
@@ -115,6 +116,12 @@ export function ProjectDetailView({
             </a>
           )}
 
+          {project.slug === 'speakwise' && project.video?.type === 'embed' && project.video.src.includes(speakwiseDemo.embedId) && (
+            <a href={speakwiseDemo.url} target="_blank" rel="noopener noreferrer" className="inline-flex mt-6 px-6 py-3 bg-[#08874a] dark:bg-[#16A34A] text-white rounded-lg font-medium hover:bg-[#0a9d56] dark:hover:bg-[#15803D] transition-colors">
+              Watch Video Demo · Version 1
+            </a>
+          )}
+
           {project.stats.length > 0 && (
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
               {project.stats.map((stat, i) => (
@@ -132,7 +139,8 @@ export function ProjectDetailView({
         {project.slug === 'speakwise' && (
           <section aria-labelledby="speakwise-research-heading" className="mb-16">
             <h2 id="speakwise-research-heading" className="text-3xl mb-6 font-semibold">Research &amp; Publications</h2>
-            <ResearchPublicationCard />
+            <ResearchPublicationCard showProjectLink={false} />
+            <ResearchUpdates />
             <MediaCoverage speakwiseOnly />
           </section>
         )}

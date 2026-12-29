@@ -69,14 +69,23 @@ export default function AboutSection() {
             {/* Left Column - School */}
             <div className="space-y-8">
               <div>
-                <div className="flex items-start justify-between mb-4">
-                  <div>
+                <div className="flex flex-col sm:flex-row items-start gap-6 mb-8">
+                  <img
+                    src="/images/ethan-li-portrait-retouched.webp"
+                    alt="Ethan Li, student researcher and developer"
+                    width={1024}
+                    height={1536}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-40 sm:w-44 h-auto shrink-0 rounded-xl border border-[var(--border)]"
+                  />
+                  <div className="min-w-0">
                     <h3 className="text-2xl font-semibold mb-2">{state.about.schoolName}</h3>
-                    <p className="text-[var(--muted-foreground)]">{state.about.location}</p>
+                    <p className="text-[var(--muted-foreground)] mb-3">{state.about.location}</p>
+                    <p className="text-sm text-[var(--muted-foreground)]/70 mb-3">{state.about.yearRange}</p>
+                    <p className="text-[var(--foreground)]/90">{state.about.gradeText}</p>
                   </div>
-                  <span className="text-sm text-[var(--muted-foreground)]/70">{state.about.yearRange}</span>
                 </div>
-                <p className="text-[var(--foreground)]/90 mb-6">{state.about.gradeText}</p>
 
                 {state.about.academicFocus.length > 0 && (
                   <div className="space-y-4">

@@ -1,7 +1,8 @@
-import { speakwisePublication as paper } from '../content/speakwisePublication';
+import { Link } from 'react-router';
+import { speakwisePublication as paper, speakwiseMilestones } from '../content/speakwisePublication';
 import { MediaCoverage } from './MediaCoverage';
 
-export function ResearchPublicationCard() {
+export function ResearchPublicationCard({ showProjectLink = true }: { showProjectLink?: boolean }) {
   return (
     <article className="bg-[var(--card)] border border-[var(--border)] rounded-xl p-6 sm:p-8">
       <div className="flex flex-wrap gap-3 mb-6 text-xs sm:text-sm">
@@ -22,10 +23,34 @@ export function ResearchPublicationCard() {
       </dl>
       <p className="mt-6 text-[var(--muted-foreground)] leading-relaxed">{paper.publicationNote}</p>
       <p className="mt-3 text-sm text-[var(--muted-foreground)]">Conference confirmation issued December 24, 2026.</p>
-      <a href={paper.confirmationUrl} target="_blank" rel="noopener noreferrer" className="inline-flex mt-6 px-5 py-3 bg-[#08874a] dark:bg-[#16A34A] text-white rounded-lg text-sm font-medium hover:bg-[#0a9d56] dark:hover:bg-[#15803D] transition-colors">
-        View Official Conference Confirmation
-      </a>
+      <div className="flex flex-wrap gap-3 mt-6">
+        {showProjectLink && (
+          <Link to="/projects/speakwise" className="inline-flex px-5 py-3 border border-[#08874a]/30 dark:border-[#16A34A]/30 text-[#08874a] dark:text-[#16A34A] rounded-lg text-sm font-medium hover:bg-[#08874a]/10 dark:hover:bg-[#16A34A]/10 transition-colors">
+            View Project
+          </Link>
+        )}
+        <a href={paper.confirmationUrl} target="_blank" rel="noopener noreferrer" className="inline-flex px-5 py-3 bg-[#08874a] dark:bg-[#16A34A] text-white rounded-lg text-sm font-medium hover:bg-[#0a9d56] dark:hover:bg-[#15803D] transition-colors">
+          View Official Conference Confirmation
+        </a>
+      </div>
     </article>
+  );
+}
+
+export function ResearchUpdates() {
+  return (
+    <section aria-labelledby="research-updates-heading" className="mt-12">
+      <h3 id="research-updates-heading" className="text-2xl font-semibold mb-6">Research Updates</h3>
+      <ol className="space-y-6 border-l border-[var(--border)] pl-6">
+        {speakwiseMilestones.map(item => (
+          <li key={item.date}>
+            <time dateTime={item.date} className="text-sm text-[#08874a] dark:text-[#16A34A]">{item.dateLabel}</time>
+            <h4 className="font-semibold mt-1 mb-2">{item.title}</h4>
+            <p className="text-sm text-[var(--muted-foreground)] leading-relaxed">{item.description}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
   );
 }
 
