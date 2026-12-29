@@ -5,6 +5,7 @@ import { SpeakWisePosters } from '../../components/SpeakWisePosters';
 import { ResearchPublicationCard, ResearchUpdates } from '../../components/ResearchSection';
 import { MediaCoverage } from '../../components/MediaCoverage';
 import { speakwiseDemo } from '../../content/speakwisePublication';
+import speakwisePresentation from '../../content/speakwisePresentation.json';
 
 /**
  * Pure presentational project detail page. Takes fully-formed data as
@@ -135,6 +136,19 @@ export function ProjectDetailView({
             </div>
           )}
         </div>
+
+        {project.slug === 'speakwise' && (
+          <section id="research-presentation" aria-labelledby="presentation-heading" className="mb-16 scroll-mt-28">
+            <h2 id="presentation-heading" className="text-3xl mb-6 flex items-center gap-4 font-semibold">
+              <span className="w-2 h-8 shrink-0 bg-[#08874a] dark:bg-[#16A34A] rounded-full" />
+              Research Presentation
+            </h2>
+            <div className="relative w-full rounded-2xl overflow-hidden border border-[var(--border)] bg-black" style={{ paddingTop: '56.25%' }}>
+              <video className="absolute inset-0 w-full h-full" src={speakwisePresentation.src} poster={speakwisePresentation.poster} title="SpeakWise research presentation — Ethan Li" controls playsInline preload="metadata" />
+            </div>
+            <p className="mt-4 text-sm text-[var(--muted-foreground)]">My research talk on preserving the details of children’s speech, including the study methods, results, and limitations. Edited for pacing, with the original presentation audio.</p>
+          </section>
+        )}
 
         {project.slug === 'speakwise' && (
           <section aria-labelledby="speakwise-research-heading" className="mb-16">
