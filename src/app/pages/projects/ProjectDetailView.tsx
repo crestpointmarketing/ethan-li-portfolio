@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { Link } from 'react-router';
 import type { Project, ProjectRef } from '@shared/projectSchema';
 import { BlockRenderer } from '../../components/project-blocks/BlockRenderer';
-import { SpeakWisePosters } from '../../components/SpeakWisePosters';
 import { ResearchPublicationCard, ResearchUpdates } from '../../components/ResearchSection';
 import { MediaCoverage } from '../../components/MediaCoverage';
 import { speakwiseDemo } from '../../content/speakwisePublication';
@@ -23,7 +22,7 @@ export function ProjectDetailView({
   prev: ProjectRef | null;
   next: ProjectRef | null;
 }) {
-  const [videoTab, setVideoTab] = useState<SpeakWiseVideoTab>('research');
+  const [videoTab, setVideoTab] = useState<SpeakWiseVideoTab>('posters');
   return (
     <div className="min-h-screen pt-20">
       <div className="max-w-[1200px] mx-auto px-6 lg:px-16 py-16">
@@ -39,13 +38,11 @@ export function ProjectDetailView({
         </Link>
 
         {/* Poster */}
-        {project.posterUrl && (project.slug === 'speakwise' && project.posterUrl.includes('speakwise-original-science-fair-poster.png') ? (
-          <SpeakWisePosters phase1Url={project.posterUrl} />
-        ) : (
+        {project.posterUrl && project.slug !== 'speakwise' && (
           <figure className="mb-12 rounded-2xl overflow-hidden border border-[var(--border)]">
             <img src={project.posterUrl} alt={`${project.title} poster`} className="w-full h-auto block" />
           </figure>
-        ))}
+        )}
 
         {/* Project Header */}
         <div className="mb-16">
@@ -139,7 +136,7 @@ export function ProjectDetailView({
           )}
         </div>
 
-        {project.slug === 'speakwise' && <SpeakWiseVideos active={videoTab} onChange={setVideoTab} />}
+        {project.slug === 'speakwise' && <SpeakWiseVideos phase1Url={project.posterUrl ?? ""} active={videoTab} onChange={setVideoTab} />}
 
         {project.slug === 'speakwise' && (
           <section aria-labelledby="speakwise-research-heading" className="mb-16">
