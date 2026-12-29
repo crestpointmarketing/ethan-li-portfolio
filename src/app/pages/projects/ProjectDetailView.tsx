@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Link } from 'react-router';
 import type { Project, ProjectRef } from '@shared/projectSchema';
 import { BlockRenderer } from '../../components/project-blocks/BlockRenderer';
@@ -5,7 +6,7 @@ import { SpeakWisePosters } from '../../components/SpeakWisePosters';
 import { ResearchPublicationCard, ResearchUpdates } from '../../components/ResearchSection';
 import { MediaCoverage } from '../../components/MediaCoverage';
 import { speakwiseDemo } from '../../content/speakwisePublication';
-import speakwisePresentation from '../../content/speakwisePresentation.json';
+import { SpeakWiseVideos, type SpeakWiseVideoTab } from '../../components/SpeakWiseVideos';
 
 /**
  * Pure presentational project detail page. Takes fully-formed data as
@@ -22,6 +23,7 @@ export function ProjectDetailView({
   prev: ProjectRef | null;
   next: ProjectRef | null;
 }) {
+  const [videoTab, setVideoTab] = useState<SpeakWiseVideoTab>('research');
   return (
     <div className="min-h-screen pt-20">
       <div className="max-w-[1200px] mx-auto px-6 lg:px-16 py-16">
@@ -118,7 +120,7 @@ export function ProjectDetailView({
           )}
 
           {project.slug === 'speakwise' && project.video?.type === 'embed' && project.video.src.includes(speakwiseDemo.embedId) && (
-            <a href={speakwiseDemo.url} target="_blank" rel="noopener noreferrer" className="inline-flex mt-6 px-6 py-3 bg-[#08874a] dark:bg-[#16A34A] text-white rounded-lg font-medium hover:bg-[#0a9d56] dark:hover:bg-[#15803D] transition-colors">
+            <a href="#research-presentation" onClick={() => setVideoTab('demo')} className="inline-flex mt-6 px-6 py-3 bg-[#08874a] dark:bg-[#16A34A] text-white rounded-lg font-medium hover:bg-[#0a9d56] dark:hover:bg-[#15803D] transition-colors">
               Watch Video Demo · Version 1
             </a>
           )}
@@ -137,18 +139,7 @@ export function ProjectDetailView({
           )}
         </div>
 
-        {project.slug === 'speakwise' && (
-          <section id="research-presentation" aria-labelledby="presentation-heading" className="mb-16 scroll-mt-28">
-            <h2 id="presentation-heading" className="text-3xl mb-6 flex items-center gap-4 font-semibold">
-              <span className="w-2 h-8 shrink-0 bg-[#08874a] dark:bg-[#16A34A] rounded-full" />
-              Research Presentation
-            </h2>
-            <div className="relative w-full rounded-2xl overflow-hidden border border-[var(--border)] bg-black" style={{ paddingTop: '56.25%' }}>
-              <video className="absolute inset-0 w-full h-full" src={speakwisePresentation.src} poster={speakwisePresentation.poster} title="SpeakWise research presentation — Ethan Li" controls playsInline preload="metadata" />
-            </div>
-            <p className="mt-4 text-sm text-[var(--muted-foreground)]">My research talk on preserving the details of children’s speech, including the study methods, results, and limitations. Edited for pacing, with the original presentation audio.</p>
-          </section>
-        )}
+        {project.slug === 'speakwise' && <SpeakWiseVideos active={videoTab} onChange={setVideoTab} />}
 
         {project.slug === 'speakwise' && (
           <section aria-labelledby="speakwise-research-heading" className="mb-16">
@@ -160,7 +151,7 @@ export function ProjectDetailView({
         )}
 
         {/* Project Demo Video */}
-        {project.video && (
+        {project.video && project.slug !== 'speakwise' && (
           <div className="mb-16">
             <h2 className="text-3xl mb-6 flex items-center gap-4" style={{ fontFamily: "'Inter', sans-serif", fontWeight: 600 }}>
               <span className="w-2 h-8 bg-[#08874a] dark:bg-[#16A34A] rounded-full" />
