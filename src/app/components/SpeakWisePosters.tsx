@@ -29,7 +29,7 @@ export function SpeakWisePosters({ phase1Url }: { phase1Url: string }) {
         const url = poster.url ?? phase1Url;
         return (
           <figure key={poster.phase} className="flex flex-col rounded-2xl overflow-hidden border border-[var(--border)] bg-[var(--card)]">
-            <figcaption className="px-5 py-4">
+            <figcaption className="px-5 py-4 lg:min-h-[104px]">
               <h2 className="text-xl font-semibold text-[#08874a] dark:text-[#16A34A]">{poster.phase} · {poster.grades}</h2>
               <p className="mt-1 text-sm text-[var(--muted-foreground)]">{poster.title}</p>
             </figcaption>
