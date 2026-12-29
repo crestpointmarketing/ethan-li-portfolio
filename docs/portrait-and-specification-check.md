@@ -4,7 +4,7 @@
 
 Use the owner's selected, second retouched portrait, `exec-0e7865ce-feb6-4401-b29e-2c97ca77baae.png`. This is the approved retouch of the supplied studio photograph, not an invented conference photograph. Preserve the original generated output and the initial photograph.
 
-The homepage Education section contains the image beside the existing school introduction. Keep the hero's established project visualization, the page palette, typography, academic text, and existing two-column Education/Certifications layout. The portrait stacks above the school introduction on small screens. Its original 2:3 framing is preserved, without additional cropping, reshaping or retouching.
+The homepage Education section contains the image beside the existing school introduction. Keep the hero's established project visualization, the page palette, typography, academic text, and existing two-column Education/Certifications layout. The portrait stacks above the school introduction on small screens. The source image remains unchanged, with no additional reshaping or retouching. After reviewing the full-height portrait, the owner requested a 25% shorter display: retain the width and crop the lower suit area using object-fit cover with top alignment. The mobile frame is 160 × 180 pixels; the desktop frame is 176 × 198 pixels.
 
 Public asset: `/images/ethan-li-portrait-retouched.webp`. Encode as lossless WebP and verify decoded RGB pixels match the selected PNG exactly. Dimensions 1024 × 1536; width/height attributes reserve image space; use lazy loading and asynchronous decoding. Original PNG: 2,048,047 bytes; public lossless asset: 1,269,014 bytes.
 

@@ -77,7 +77,7 @@ export default function AboutSection() {
                     height={1536}
                     loading="lazy"
                     decoding="async"
-                    className="w-40 sm:w-44 h-auto shrink-0 rounded-xl border border-[var(--border)]"
+                    className="w-40 h-[180px] sm:w-44 sm:h-[198px] shrink-0 object-cover object-top rounded-xl border border-[var(--border)]"
                   />
                   <div className="min-w-0">
                     <h3 className="text-2xl font-semibold mb-2">{state.about.schoolName}</h3>
