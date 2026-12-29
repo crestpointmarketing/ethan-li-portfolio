@@ -3,13 +3,13 @@ const posters = [
     phase: 'Phase 1',
     grades: 'Grades 10–11',
     title: 'Speech-Repair Prototype',
-    description: 'Original science fair poster for the early speech-repair prototype.',
+    description: 'Completed Phase 1: original science fair poster for the speech-repair prototype.',
   },
   {
     phase: 'Phase 2',
     grades: 'Grades 11–12',
     title: 'Child Speech Recognition Research',
-    description: 'New summary poster based on the Phase 2 research manuscript, including reported results and their scope.',
+    description: 'Completed Phase 2: summary of the existing research study. These results are not new December tests.',
   },
 ];
 

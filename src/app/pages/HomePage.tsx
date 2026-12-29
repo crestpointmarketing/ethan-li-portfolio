@@ -7,6 +7,8 @@ import ProjectsSection from '../components/ProjectsSection';
 import AchievementsSection from '../components/AchievementsSection';
 import MomentsSection from '../components/MomentsSection';
 import ContactSection from '../components/ContactSection';
+import ResearchSection from '../components/ResearchSection';
+import { speakwisePublication } from '../content/speakwisePublication';
 
 export default function HomePage() {
   const [isLoaded, setIsLoaded] = useState(false);
@@ -99,10 +101,10 @@ export default function HomePage() {
                   <div className="w-1.5 h-1.5 rounded-full bg-[#08874a] dark:bg-[#16A34A]" />
                   USACO Gold
                 </span>
-                <span className="flex items-center gap-2">
+                <a href="/#research" className="flex items-center gap-2 hover:text-[var(--foreground)] transition-colors">
                   <div className="w-1.5 h-1.5 rounded-full bg-[#08874a] dark:bg-[#16A34A]" />
-                  IEEE BigData 2026 — Paper Accepted
-                </span>
+                  {speakwisePublication.heroLabel}
+                </a>
                 <span className="flex items-center gap-2">
                   <div className="w-1.5 h-1.5 rounded-full bg-[#08874a] dark:bg-[#16A34A]" />
                   National Merit Semifinalist
@@ -142,6 +144,7 @@ export default function HomePage() {
       <AboutSection />
       <ExperienceSection />
       <ProjectsSection />
+      <ResearchSection />
       <AchievementsSection />
       <MomentsSection />
       <ContactSection />

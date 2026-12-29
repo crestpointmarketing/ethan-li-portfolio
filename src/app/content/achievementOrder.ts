@@ -52,12 +52,12 @@ export function orderAchievements(categories: AchievementCategory[]): Achievemen
     const primary: AchievementCategory['awards'] = commonAppOrder.flatMap(title => {
       const award = category.awards.find(item => item.title === title);
       const descriptions: Record<string, string> = {
-        'IEEE BigData 2026 High School Symposium': 'International recognition. Sole-authored paper, “SpeakWise: Repair-Ready Child Speech Recognition via Verbatim Evidence Preservation,” accepted for presentation on December 17, 2026, in Phoenix, AZ.',
+        'IEEE BigData 2026 High School Symposium': 'International recognition. Sole-authored, peer-reviewed paper presented orally in Session C2 — Speech and Audio, December 17, 2026, Phoenix, AZ. IEEE BigData 2026 proceedings and IEEE Xplore publication forthcoming.',
         'USACO (USA Computing Olympiad)': 'National recognition: Gold Division in the USA Computing Olympiad.',
         'National Merit Scholarship Program': 'National recognition: National Merit Semifinalist based on PSAT/NMSQT performance.',
         'Scholastic Writing Awards': 'State/Regional recognition: Regional Silver Key for critical essay writing.',
       };
-      return award ? [{ ...award, title: displayNames[title] ?? award.title, date: commonAppGrades[title], description: descriptions[title] }] : [];
+      return award ? [{ ...award, title: displayNames[title] ?? award.title, date: commonAppGrades[title], description: descriptions[title], ...(title === 'IEEE BigData 2026 High School Symposium' ? { achievement: 'Sole-Authored, Peer-Reviewed Paper & Oral Presentation' } : {}) }] : [];
     });
     const regional = category.awards.find(award => award.title === regionalFair);
     const school = category.awards.find(award => award.title === schoolFair);
@@ -77,6 +77,6 @@ export function orderAchievements(categories: AchievementCategory[]): Achievemen
     const additional = category.awards.filter(award =>
       !commonAppOrder.includes(award.title) && award.title !== regionalFair && award.title !== schoolFair,
     );
-    return { ...category, awards: [...primary, ...additional] };
+    return { ...category, awards: [...primary, ...additional.map(award => award.title === 'HPHS Sci Tech Fest' ? { ...award, title: 'HPHS SciTech Fair — Jay Ingram Award', achievement: 'Jay Ingram Award', date: '2026', description: 'Recognition for the Phase 1 SpeakWise speech-repair prototype at HPHS SciTech Fair 2026.' } : award)] };
   });
 }

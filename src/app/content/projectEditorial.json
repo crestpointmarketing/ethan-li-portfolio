@@ -1,9 +1,9 @@
 {
   "speakwise": {
-    "title": "SpeakWise — Child Speech Recognition Research",
+    "title": "SpeakWise — Child Speech Recognition & Assistive Communication",
     "subtitles": [
-      "Building a speech recognizer that keeps the details of what a child says",
-      "Researcher & Developer · Independent Speech Research · Patent Pending"
+      "Preserving a child’s original words, voice, and individuality",
+      "Independent Researcher & Developer · Patent Pending"
     ],
     "sections": {
       "Motivation & Societal Need": {
@@ -19,7 +19,7 @@
         }
       },
       "Core Innovation & Technical Approach": {
-        "heading": "The First Prototype",
+        "heading": "Phase 1 — AI-Assisted Speech Repair (Completed)",
         "blocks": {
           "0": {
             "title": "Prototype: Recognition → Editing → Synthesis",
@@ -202,21 +202,21 @@
           },
           "2": {
             "paragraphs": [
-              "SpeakWise received Honorable Mention at the Dallas Regional Science & Engineering Fair and first place at the Highland Park High School SciTech Fair, with a $3,000 award. These recognized the earlier speech-repair prototype."
+              "Phase 1 received First Place in the Technology Division at HPHS SciTech Fair 2026, with a $3,000 award; the Jay Ingram Award at HPHS SciTech Fair 2026; and Honorable Mention at the Dallas Regional Science & Engineering Fair 2026."
             ],
             "title": "Science Fair Recognition"
           }
         }
       },
       "Phase 2 — Child-Adapted, Disfluency-Preserving ASR": {
-        "heading": "The Speech Recognition Study",
+        "heading": "Phase 2 — Child Speech Recognition Research (Completed)",
         "blocks": {
           "0": {
             "paragraphs": [
-              "For Phase 2, I adapted wav2vec 2.0 with CTC to children’s speech. The study used 116.0 hours of training audio from 1,738 children (64,941 utterances), then evaluated 17,306 utterances from 434 children kept separate from training.",
+              "For Phase 2, I adapted wav2vec 2.0 using Connectionist Temporal Classification (CTC) to children’s speech. The study used 116.0 hours of training audio from 1,738 children (64,941 utterances), then evaluated 17,306 utterances from 434 children kept separate from training.",
               "The manuscript reports a 21.74% word error rate and 69.1% recall for marked fillers and immediate whole-word repetitions. Word error rate counts replaced, missing, and added words; recall measures how many of the marked details the transcript kept. Neither score measures a child’s fluency or a therapy outcome.",
               "I also adapted the recognizer with 3.88 hours of preschool speech from 36 children. On 1,293 paired validation utterances from nine unseen four-year-olds, word error rate fell from 79.31% to 68.95%. Errors remained high, and the small group limits what I can conclude.",
-              "These are results reported in the Phase 2 manuscript summarized in the poster above. My sole-authored paper was accepted for presentation at the IEEE BigData 2026 High School Symposium, scheduled for December 17, 2026, in Phoenix."
+              "These results come from the existing Phase 2 study, not new tests conducted in December. I presented my sole-authored, peer-reviewed paper at the IEEE BigData 2026 High School Symposium on December 17, 2026, in Phoenix, Arizona, in Session C2 — Speech and Audio. The paper is accepted for inclusion in the conference proceedings; IEEE Xplore publication is forthcoming."
             ]
           },
           "1": {
@@ -288,23 +288,53 @@
     ],
     "badges": [
       {
-        "text": "Speech Research",
+        "text": "Phases 1 & 2 Completed",
         "variant": "accent"
       },
       {
-        "text": "IEEE BigData 2026 — Accepted (Sole Author)",
+        "text": "IEEE BigData 2026 — Oral Presentation",
         "variant": "accent"
       },
       {
-        "text": "Grades 10–12 · Year-round",
+        "text": "2024–Present · Grades 10–12",
         "variant": "neutral"
       },
       {
         "text": "Patent Pending",
         "variant": "accent"
+      },
+      {
+        "text": "Phase 3 Planned",
+        "variant": "neutral"
       }
     ],
-    "period": "Grades 10–12 · Year-round"
+    "period": "2024–Present · Grades 10–12",
+    "additionalSections": [
+      {
+        "heading": "Phase 3 — Clinician Feedback & Practical Applications (Planned)",
+        "orderIndex": 100,
+        "blocksVersion": 1,
+        "blocks": [
+          {
+            "type": "prose",
+            "paragraphs": [
+              "Next, I plan to seek feedback from speech-language pathologists, learn more about children’s communication needs, and refine SpeakWise based on professional insights. This phase is planned; no clinical collaboration or clinical validation is being claimed."
+            ]
+          },
+          {
+            "type": "next_steps",
+            "statusLabel": "Planned — Not Yet Completed",
+            "intro": "Possible next steps, subject to professional guidance and the appropriate arrangements:",
+            "items": [
+              "Demonstrate the prototype to clinicians and ask for feedback.",
+              "Seek opportunities to observe speech therapy and better understand practical needs.",
+              "Refine and test the prototype in response to professional advice.",
+              "Explore a supervised pilot program with an interested organization."
+            ]
+          }
+        ]
+      }
+    ]
   },
   "pomelo-labs": {
     "title": "PomeloLabs.ai — AI Search Analytics & Optimization Platform",

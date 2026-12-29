@@ -8,6 +8,7 @@ type SectionCopy = {
 };
 type ProjectCopy = Omit<Partial<Project>, 'sections'> & {
   sections: Record<string, SectionCopy>;
+  additionalSections?: Project['sections'];
 };
 const editorial = rawEditorial as Record<string, ProjectCopy>;
 
@@ -17,7 +18,7 @@ const editorial = rawEditorial as Record<string, ProjectCopy>;
 export function refineProjectCopy(project: Project): Project {
   const copy = editorial[project.slug];
   if (!copy) return project;
-  const { sections: sectionCopy, ...headerCopy } = copy;
+  const { sections: sectionCopy, additionalSections = [], ...headerCopy } = copy;
   return projectSchema.parse({
     ...project,
     ...headerCopy,
@@ -28,7 +29,7 @@ export function refineProjectCopy(project: Project): Project {
         ? { ...badge, text: headerCopy.period }
         : badge,
     ),
-    sections: project.sections.map((section, sectionIndex) => {
+    sections: [...project.sections.map((section, sectionIndex) => {
       const revision = sectionCopy[section.heading];
       if (!revision) return section;
       return {
@@ -42,7 +43,7 @@ export function refineProjectCopy(project: Project): Project {
             : {}),
         })),
       };
-    }),
+    }), ...additionalSections],
   });
 }
 

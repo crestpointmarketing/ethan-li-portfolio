@@ -4,19 +4,19 @@ import { commonAppCommitments } from './commonAppFacts';
 // Homepage wording only; CMS links, media, and publication state stay intact.
 export const homepageProjectCopy: Record<string, Partial<ProjectCard>> = {
   speakwise: {
-    title: 'SpeakWise — Child Speech Recognition Research',
-    subtitles: ['What does AI miss when a child speaks?', 'Researcher & Developer · Independent Speech Research · Patent Pending'],
-    period: 'Grades 10–12 · Year-round',
+    title: 'SpeakWise — Child Speech Recognition & Assistive Communication',
+    subtitles: ['Preserving a child’s words, voice, and individuality', 'Independent Researcher & Developer · Patent Pending'],
+    period: '2024–Present · Grades 10–12',
     cardHighlights: [
       'I built adjustable speech correction and voice cloning after seeing a friend and my younger brother face speech difficulties. Their feedback shifted my focus toward preserving what a child says.',
       'I adapted wav2vec 2.0 with CTC using 116.0 hours of audio from 1,738 children. Held-out evaluation: 21.74% word error rate and 69.1% recall for marked repetitions and fillers.',
-      'First-named inventor on the U.S. provisional application filed August 23, 2026; sole-author paper accepted for the IEEE BigData 2026 High School Symposium.',
+      'I presented my sole-authored, peer-reviewed paper at the IEEE BigData 2026 High School Symposium on December 17, 2026, in Phoenix. First-named inventor on the U.S. provisional application filed August 23, 2026.',
     ],
     cardTeaser: {
       label: 'Research Focus',
       items: [
-        'Phase 1 explored speech repair; Phase 2 asks whether a recognizer can keep the words, repetitions, and fillers a child actually used.',
-        'IEEE presentation scheduled for December 17, 2026, in Phoenix. Research results do not establish clinical effectiveness.',
+        'Phases 1 & 2 Completed: adjustable speech repair and child speech recognition. Phase 3 Planned: clinician feedback and practical applications.',
+        'Proceedings forthcoming; IEEE Xplore publication is pending. The Phase 2 results above are from the existing study, not new December tests. Research results do not establish clinical effectiveness.',
       ],
     },
   },
