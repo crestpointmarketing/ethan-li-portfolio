@@ -1,3 +1,52 @@
 {
-  "rewrites": [{ "source": "/((?!api/).*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/projects/speakwise",
+      "destination": "/page-metadata/projects/speakwise.html"
+    },
+    {
+      "source": "/projects/pomelo-labs",
+      "destination": "/page-metadata/projects/pomelo-labs.html"
+    },
+    {
+      "source": "/projects/expressive",
+      "destination": "/page-metadata/projects/expressive.html"
+    },
+    {
+      "source": "/projects/activityhub",
+      "destination": "/page-metadata/projects/activityhub.html"
+    },
+    {
+      "source": "/projects/vla-robot-manipulation",
+      "destination": "/page-metadata/projects/vla-robot-manipulation.html"
+    },
+    {
+      "source": "/projects/zeitgeist",
+      "destination": "/page-metadata/projects/zeitgeist.html"
+    },
+    {
+      "source": "/projects/elocutionist",
+      "destination": "/page-metadata/projects/elocutionist.html"
+    },
+    {
+      "source": "/experience/dreamcollege-ai",
+      "destination": "/page-metadata/experience/dreamcollege-ai.html"
+    },
+    {
+      "source": "/experience/onesource-cloud",
+      "destination": "/page-metadata/experience/onesource-cloud.html"
+    },
+    {
+      "source": "/experience/ut-austin-power-electronics",
+      "destination": "/page-metadata/experience/ut-austin-power-electronics.html"
+    },
+    {
+      "source": "/patent",
+      "destination": "/page-metadata/patent.html"
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ]
 }

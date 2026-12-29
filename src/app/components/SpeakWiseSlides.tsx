@@ -5,6 +5,7 @@ export function SpeakWiseSlides() {
   const count = 14;
   return (
     <div>
+      <p className="mb-4 text-sm text-[var(--muted-foreground)]">Original presentation slides · November 13, 2026 version</p>
       <a href="/research/speakwise-presentation-slides.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open presentation slides as PDF">
         <img src={`/research/speakwise-slides/slide-${String(slide).padStart(2, '0')}.jpg`} alt={`SpeakWise research presentation, slide ${slide} of ${count}`} width={1600} height={900} className="w-full h-auto block rounded-2xl border border-[var(--border)]" />
       </a>

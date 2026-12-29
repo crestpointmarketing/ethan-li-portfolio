@@ -16,7 +16,7 @@ export const homepageProjectCopy: Record<string, Partial<ProjectCard>> = {
       label: 'Research Focus',
       items: [
         'Phases 1 & 2 Completed: adjustable speech repair and child speech recognition. Phase 3 Planned: clinician feedback and practical applications.',
-        'Proceedings forthcoming; IEEE Xplore publication is pending. The Phase 2 results above are from the existing study, not new December tests. Research results do not establish clinical effectiveness.',
+        'Conference proceedings and IEEE Xplore publication forthcoming. The study measures transcription and evidence preservation, not clinical effectiveness.',
       ],
     },
   },
@@ -53,7 +53,7 @@ export const homepageProjectCopy: Record<string, Partial<ProjectCard>> = {
   activityhub: {
     title: 'ActivityHub — Volunteer Coordination',
     subtitles: ['Helping volunteers and organizers keep track', 'President of Computer Science Chapter · ACAESUSA · Independent Developer'],
-    period: '2026 · ACAESUSA: Grades 9–11',
+    period: '2026 · ACAESUSA: Grades 9–12',
     cardHighlights: [
       'I independently built ActivityHub in 2026 for ACAESUSA’s events, volunteer registration, attendance, and service-hour tracking.',
       'As Computer Science Chapter president, I taught members CS skills and volunteered at fundraisers and events.',

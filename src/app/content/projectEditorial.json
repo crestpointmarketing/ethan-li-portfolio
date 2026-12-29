@@ -162,42 +162,28 @@
         "heading": "Questions That Came Out of the Prototype",
         "blocks": {
           "0": {
-            "title": "Questions Raised by the Prototype",
+            "title": "Access, Choice, and Evaluation",
             "items": [
               {
                 "label": "Access",
-                "body": "Could a practice interface be easier to reach and use? Accessibility is a design goal, not a demonstrated treatment outcome."
+                "body": "Could the interface make practice easier to reach and use?"
               },
               {
-                "label": "Agency",
-                "body": "Can a person inspect or reject a revision rather than have their speech silently replaced?"
+                "label": "Choice",
+                "body": "Can a speaker inspect and reject a suggested edit?"
               },
               {
                 "label": "Evaluation",
-                "body": "How should transcription quality, editing quality, and usefulness of feedback be evaluated separately?"
+                "body": "How should I test transcription, editing, and usefulness separately?"
               }
             ]
           },
           "1": {
-            "title": "Questions I Had to Think About",
-            "intro": "Building it raised a few related questions:",
-            "items": [
-              {
-                "label": "Speech processing",
-                "body": "Check transcription errors and whether repetitions and fillers are kept."
-              },
-              {
-                "label": "What the transcript keeps",
-                "body": "Keep a record of what was said separate from an edited version."
-              },
-              {
-                "label": "Information quality",
-                "body": "Ask what is lost between audio, text, and synthesized output, and make those losses visible."
-              },
-              {
-                "label": "Human-computer interaction",
-                "body": "Treat control over editing and access to the original as interface questions."
-              }
+            "type": "prose",
+            "title": "From Transcription to the Full Tool",
+            "intro": "",
+            "paragraphs": [
+              "Preserving a transcript is one step. I still need to evaluate editing, voice synthesis, and the way a speaker controls the result."
             ]
           },
           "2": {
@@ -1238,7 +1224,7 @@
         "label": "Access boundaries"
       }
     ],
-    "period": "2026 · ACAESUSA: Grades 9–11"
+    "period": "2026 · ACAESUSA: Grades 9–12"
   },
   "zeitgeist": {
     "title": "Zeitgeist — AI-Assisted Stock Market & Investment Research",
@@ -1330,7 +1316,8 @@
               "I used FastAPI to connect data requests, calculations, and AI responses.",
               "Docker packages the application and its dependencies for deployment.",
               "Keeping these steps separate helps me track where an incorrect summary began."
-            ]
+            ],
+            "intro": ""
           }
         }
       },

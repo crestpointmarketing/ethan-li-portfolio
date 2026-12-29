@@ -1,0 +1,50 @@
+{
+  "/": {
+    "title": "Ethan Li | Student Researcher & Builder",
+    "description": "Ethan Li is a high school student exploring linguistics, informatics, and information science through speech research, AI information tools, and creative software."
+  },
+  "/projects/speakwise": {
+    "title": "SpeakWise — Child Speech Research | Ethan Li",
+    "description": "Ethan Li’s child speech recognition and assistive communication research: preserving original words, repetitions, and fillers, with study results, posters, slides, and a research presentation."
+  },
+  "/projects/pomelo-labs": {
+    "title": "PomeloLabs.ai — AI Search Analytics | Ethan Li",
+    "description": "A commercial AI marketing platform Ethan Li built for business subscribers, with AI search analytics, content workflows, 200+ articles published, and a provisional patent application."
+  },
+  "/projects/expressive": {
+    "title": "Expressive — Open-Source Audio Plugin | Ethan Li",
+    "description": "Ethan Li’s C++ and JUCE audio plugin maps MIDI velocity to stereo movement. Explore the independent project, controls, and open-source release."
+  },
+  "/projects/activityhub": {
+    "title": "ActivityHub — Volunteer Coordination | Ethan Li",
+    "description": "Ethan Li built ActivityHub for volunteer registration, attendance, and reviewed service-hour records, drawing on his work with ACAESUSA."
+  },
+  "/projects/vla-robot-manipulation": {
+    "title": "VLA Robotics — Robot Manipulation Research | Ethan Li",
+    "description": "Ethan Li led a five-person UT Dallas STEM Bridge team studying how camera images and language instructions guide robot arms across tabletop and lightbox environments."
+  },
+  "/projects/zeitgeist": {
+    "title": "Zeitgeist — Stock Market Research | Ethan Li",
+    "description": "Ethan Li’s stock-market research platform connects market data, calculations, and AI explanations, with deep-research analysis and interactive CFO insight agents."
+  },
+  "/projects/elocutionist": {
+    "title": "Elocutionist — Speaking & Interview Practice | Ethan Li",
+    "description": "Ethan Li independently built an interview-practice app connecting background documents, generated questions, speech transcription, and feedback on answer content and structure."
+  },
+  "/experience/dreamcollege-ai": {
+    "title": "DreamCollege.ai Internship | Ethan Li",
+    "description": "Ethan Li led a four-person team during a six-week internship, building an AI interview-practice module integrated into DreamCollege.ai’s live client product."
+  },
+  "/experience/onesource-cloud": {
+    "title": "OneSource Cloud Internship | Ethan Li",
+    "description": "During a four-week internship, Ethan Li tested model performance and API costs with a senior developer and helped present B2B compute services at GenAI Week 2025."
+  },
+  "/experience/ut-austin-power-electronics": {
+    "title": "UT Austin SPEC Research Visit | Ethan Li",
+    "description": "Ethan Li’s one-week student research experience at UT Austin SPEC, learning circuit assembly, hardware testing, and solar-panel measurements with two graduate mentors."
+  },
+  "/patent": {
+    "title": "U.S. Provisional Patent Applications | Ethan Li",
+    "description": "Ethan Li is the first-named inventor on two U.S. provisional patent applications for SpeakWise speech repair and PomeloLabs.ai search visibility evaluation. Both are patent pending."
+  }
+}

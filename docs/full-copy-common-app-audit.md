@@ -1,5 +1,7 @@
 # Full public-copy audit — October 28, 2026
 
+> Historical record. The newer 2026-10-31 preview, `Ethan Li - Student info _ Common App.pdf` (13 pages), records ACAESUSA participation in Grades 9–12, superseding Grades 9–11 below. Later IEEE completion updates also supersede the scheduled-presentation descriptions in this record. See `current-live-site-review.md` and `speakwise-ieee-presentation-update.md`.
+
 ## Authority and scope
 
 Authority for activities, roles, commitments, honors, and the additional-information disclosures: `C:\Users\Vivian\Downloads\Common App _ Common App.pdf`, preview printed October 14, 2026. This is a preview, not independently verified proof of the current submitted application. Activities are on pp. 5–7; honors on p. 4; research, mathematics, patent and family context on pp. 9–10.

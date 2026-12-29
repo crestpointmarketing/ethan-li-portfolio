@@ -7,7 +7,7 @@
     "node": "24.x"
   },
   "scripts": {
-    "build": "vite build",
+    "build": "vite build && node scripts/build-page-metadata.mjs",
     "dev": "vite",
     "seed": "node scripts/seed.mjs",
     "seed:site-content": "node scripts/seed-site-content.mjs"

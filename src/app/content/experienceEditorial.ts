@@ -69,14 +69,10 @@ const experienceCopy: Record<string, Partial<Experience>> = {
       { title: 'Model Testing', body: 'Helped test the LLM development platform with a senior developer.' },
       { title: 'API Costs', body: 'Compared API costs alongside model performance, learning to consider both when looking at an AI service.' },
       { title: 'Infrastructure Exposure', body: 'Learned about the computing infrastructure that supports AI applications through the company’s work.' },
-      { title: 'Working With a Developer', body: 'Worked through testing tasks with a senior developer and learned how the team checked results.' },
-      { title: 'Learning the Constraints', body: 'Got practical exposure to questions about performance, running costs, and deployment.' },
       { title: 'GenAI Week', body: 'Helped market B2B compute services at the 2025 event in Santa Clara.' },
-      { title: 'Working Across Roles', body: 'Took part in both technical testing and explaining the company’s services.' },
     ],
     takeawayParagraphs: [
-      'Comparing performance with API costs helped me see the trade-offs behind an AI feature: it needs to be useful and practical to run.',
-      'Working with a senior developer introduced me to model testing and infrastructure decisions beyond my own applications.',
+      'Working with a senior developer taught me to compare model performance with running costs. Presenting B2B compute services at GenAI Week also gave me practice explaining the infrastructure behind AI applications.',
     ],
   },
   'ut-austin-power-electronics': {

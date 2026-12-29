@@ -20,6 +20,7 @@ export default function AboutSection() {
           status: 'ready',
           about: {
             ...data.about,
+            certifications: (data.about.certifications ?? []).map((cert: { title: string; org: string }) => ({ ...cert, title: cert.title.replace(/\s*\(Grade A\)/g, '') })),
             gradeText: 'Grade 12 · Expected graduation: May 2027',
             academicFocus: [
               'Latin I–V — Classical Languages: language structure and classical texts',

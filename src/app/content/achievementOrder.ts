@@ -23,6 +23,9 @@ const schoolFair = 'HPHS SciTech Fair';
 
 export function orderAchievements(categories: AchievementCategory[]): AchievementCategory[] {
   return categories.map(category => {
+    if (category.category.startsWith('CTY')) {
+      return { ...category, awards: category.awards.map(award => award.achievement === 'Grade: A' ? { ...award, achievement: 'Successful Completion' } : award) };
+    }
     if (category.category === 'Academic & Leadership') {
       return {
         ...category,
@@ -32,7 +35,7 @@ export function orderAchievements(categories: AchievementCategory[]): Achievemen
               ...award,
               title: 'Asian Culture and Education Society USA (ACAESUSA)',
               achievement: 'President of Computer Science Chapter',
-              date: 'Grades 9–11',
+              date: 'Grades 9–12',
               description: 'Volunteered at fundraisers and events, taught computer-science skills, and built ActivityHub for event management and volunteer registration/tracking. ' + commonAppCommitments.activityhub,
             };
           }
