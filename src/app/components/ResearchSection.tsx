@@ -1,4 +1,5 @@
 import { speakwisePublication as paper } from '../content/speakwisePublication';
+import { MediaCoverage } from './MediaCoverage';
 
 export function ResearchPublicationCard() {
   return (
@@ -37,6 +38,7 @@ export default function ResearchSection() {
           <div className="w-20 h-1 bg-[#08874a] dark:bg-[#16A34A]" />
         </div>
         <ResearchPublicationCard />
+        <MediaCoverage />
       </div>
     </section>
   );

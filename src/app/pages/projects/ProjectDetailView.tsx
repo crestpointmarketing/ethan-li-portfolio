@@ -3,6 +3,7 @@ import type { Project, ProjectRef } from '@shared/projectSchema';
 import { BlockRenderer } from '../../components/project-blocks/BlockRenderer';
 import { SpeakWisePosters } from '../../components/SpeakWisePosters';
 import { ResearchPublicationCard } from '../../components/ResearchSection';
+import { MediaCoverage } from '../../components/MediaCoverage';
 
 /**
  * Pure presentational project detail page. Takes fully-formed data as
@@ -132,6 +133,7 @@ export function ProjectDetailView({
           <section aria-labelledby="speakwise-research-heading" className="mb-16">
             <h2 id="speakwise-research-heading" className="text-3xl mb-6 font-semibold">Research &amp; Publications</h2>
             <ResearchPublicationCard />
+            <MediaCoverage speakwiseOnly />
           </section>
         )}
 

@@ -4,20 +4,29 @@ const posters = [
     grades: 'Grades 10–11',
     title: 'Speech-Repair Prototype',
     description: 'Completed Phase 1: original science fair poster for the speech-repair prototype.',
+    url: null,
   },
   {
     phase: 'Phase 2',
     grades: 'Grades 11–12',
     title: 'Child Speech Recognition Research',
     description: 'Completed Phase 2: summary of the existing research study. These results are not new December tests.',
+    url: '/project-posters/speakwise-phase2-poster.png',
+  },
+  {
+    phase: 'Phase 3',
+    grades: 'Planned',
+    title: 'Clinician Feedback & Practical Applications',
+    description: 'Planning poster: professional feedback, observations, prototype refinement, and a possible supervised pilot. These steps have not been completed.',
+    url: '/project-posters/speakwise-phase3-poster.png',
   },
 ];
 
 export function SpeakWisePosters({ phase1Url }: { phase1Url: string }) {
   return (
-    <section aria-label="SpeakWise Phase 1 and Phase 2 posters" className="mb-12 grid grid-cols-1 lg:grid-cols-2 gap-6">
-      {posters.map((poster, index) => {
-        const url = index === 0 ? phase1Url : '/project-posters/speakwise-phase2-poster.png';
+    <section aria-label="SpeakWise Phase 1, Phase 2, and planned Phase 3 posters" className="mb-12 grid grid-cols-1 lg:grid-cols-3 gap-6">
+      {posters.map(poster => {
+        const url = poster.url ?? phase1Url;
         return (
           <figure key={poster.phase} className="flex flex-col rounded-2xl overflow-hidden border border-[var(--border)] bg-[var(--card)]">
             <figcaption className="px-5 py-4">
