@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Link } from 'react-router';
 import HeroVisual from '../components/HeroVisual';
 import AboutSection from '../components/AboutSection';
 import ExperienceSection from '../components/ExperienceSection';
@@ -101,10 +102,10 @@ export default function HomePage() {
                   <div className="w-1.5 h-1.5 rounded-full bg-[#08874a] dark:bg-[#16A34A]" />
                   USACO Gold
                 </span>
-                <a href="/#research" className="flex items-center gap-2 hover:text-[var(--foreground)] transition-colors">
+                <Link to="/#research" className="flex items-center gap-2 hover:text-[var(--foreground)] transition-colors">
                   <div className="w-1.5 h-1.5 rounded-full bg-[#08874a] dark:bg-[#16A34A]" />
                   {speakwisePublication.heroLabel}
-                </a>
+                </Link>
                 <span className="flex items-center gap-2">
                   <div className="w-1.5 h-1.5 rounded-full bg-[#08874a] dark:bg-[#16A34A]" />
                   National Merit Semifinalist

@@ -26,3 +26,5 @@ No completed clinical collaboration, therapy shadowing, clinical validation, sup
 ## Verification
 
 Build and whitespace checks; confirm the uploaded PDF matches the source bytes; compare all other project editorial records and SpeakWise statistic cards with the prior revision. Browser checks cover all 12 public routes at seven viewport widths, old-status removal, matching new statuses, research section/anchor, the two posters, published confirmation link, and unchanged study numbers. Repeat on production after deployment. These are browser viewport checks, not physical-device testing.
+
+Research badge navigation uses the router link so the existing hash-alignment observer follows asynchronous homepage layout changes. Verified with deliberately delayed project loading at 390px and 1440px and with a direct /#research URL.
