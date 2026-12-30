@@ -3,9 +3,12 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
 const pages = JSON.parse(readFileSync('shared/pageMetadata.json', 'utf8'));
 const template = readFileSync('dist/index.html', 'utf8');
+const origin = 'https://www.ethanli.ai';
+const sitemapEntries = [];
 const escape = value => value.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 for (const [route, meta] of Object.entries(pages)) {
-  const canonical = 'https://www.ethanli.ai' + (route === '/' ? '/' : route);
+  const canonical = origin + route;
+  sitemapEntries.push(`  <url><loc>${escape(canonical)}</loc></url>`);
   const title = escape(meta.title), description = escape(meta.description);
   const html = template
     .replace(/<title>.*?<\/title>/, `<title>${title}</title>`)
@@ -18,4 +21,14 @@ for (const [route, meta] of Object.entries(pages)) {
   mkdirSync(path.dirname(output), { recursive: true });
   writeFileSync(output, html);
 }
-console.log(`Generated metadata for ${Object.keys(pages).length} public pages.`);
+writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${sitemapEntries.join('\n')}
+</urlset>
+`);
+writeFileSync('dist/robots.txt', `User-agent: *
+Disallow: /admin
+
+Sitemap: ${origin}/sitemap.xml
+`);
+console.log(`Generated metadata and sitemap for ${sitemapEntries.length} public pages.`);
