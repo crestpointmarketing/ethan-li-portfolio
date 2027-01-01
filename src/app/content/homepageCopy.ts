@@ -35,7 +35,7 @@ export const homepageProjectCopy: Record<string, Partial<ProjectCard>> = {
     subtitles: ['Studying how robot manipulation policies generalize across environments', 'Research Team Leader · UT Dallas STEM Bridge Program · 3rd Place of 20+ Teams'],
     period: 'Summer 2026 · 6 weeks · Grade 12',
     cardHighlights: [
-      'I led a five-person team at UT Dallas STEM Bridge studying robotic arms that act on camera images and instructions. We placed 3rd of 20+ teams.',
+      'I led a four-person team at UT Dallas STEM Bridge studying robotic arms that act on camera images and instructions. We placed 3rd of 20+ teams.',
       'I helped coordinate data collection, model training, and testing with teammates and mentors. We compared tabletop, lightbox, and mixed training data.',
       'I worked with the team on the poster, presentation, and live robot demonstration, keeping our conclusions tied to the conditions we tested.',
     ],
@@ -46,7 +46,7 @@ export const homepageProjectCopy: Record<string, Partial<ProjectCard>> = {
     period: 'Grades 11–12 · Year-round',
     cardHighlights: [
       'I independently built an open-source VST3 effects and panning plugin in C++ with JUCE, inspired by my own music production.',
-      '3,400+ downloads from producers and 40+ GitHub stars (reported October 2026).',
+      'By December 2026, Expressive had 3,400+ downloads and 30+ GitHub stars.',
       'I mapped MIDI note velocity to stereo movement and built controls for its width, speed, and curve so musicians could shape the effect.',
     ],
   },

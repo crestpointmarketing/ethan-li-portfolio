@@ -810,7 +810,7 @@
         "blocks": {
           "0": {
             "paragraphs": [
-              "At the six-week UT Dallas STEM Bridge program, I led a five-person team researching vision-language-action models for robotic arms with graduate mentors and faculty at the Intelligent Robotics and Vision Lab.",
+              "At the six-week UT Dallas STEM Bridge program, I led a four-person team researching vision-language-action models for robotic arms with graduate mentors and faculty at the Intelligent Robotics and Vision Lab.",
               "I helped coordinate data collection, model training, and testing, then worked with the team on our poster, presentation, and live robot demonstration. We placed 3rd of 20+ teams. The experiments and hardware work were shared."
             ],
             "title": "My Role in a Collaborative Study"
@@ -973,7 +973,7 @@
     },
     "stats": [
       {
-        "value": "5",
+        "value": "4",
         "label": "Team members"
       },
       {
@@ -1004,7 +1004,7 @@
           "0": {
             "paragraphs": [
               "I independently built Expressive in C++ with JUCE, inspired by my own music production and experience playing piano and clarinet. The VST3 effect maps MIDI note velocity to stereo movement.",
-              "Reported October 2026: 3,400+ downloads from producers and 40+ GitHub stars. I released the code as open source so others could use and change it."
+              "I released the code as open source so others could use and change it. By December 2026, Expressive had 3,400+ downloads and 30+ GitHub stars."
             ]
           }
         }
@@ -1062,7 +1062,7 @@
             "title": "From a Music Idea to a Release",
             "items": [
               "I built the effect and controls, packaged the plugin, and released the source code.",
-              "The October 2026 snapshot records 3,400+ downloads from producers and 40+ GitHub stars.",
+              "By December 2026, Expressive had 3,400+ downloads and 30+ GitHub stars.",
               "Listening while adjusting the smoothing, width, and curve helped me connect a control’s behavior to what another musician would hear.",
               "I learned to build within existing music software. The standalone version also lets someone try the effect without a digital audio workstation."
             ]
@@ -1073,11 +1073,11 @@
     "stats": [
       {
         "value": "3.4k+",
-        "label": "Downloads reported Oct. 2026"
+        "label": "Downloads reported Dec. 2026"
       },
       {
-        "value": "40+",
-        "label": "GitHub stars reported Oct. 2026"
+        "value": "30+",
+        "label": "GitHub stars reported Dec. 2026"
       },
       {
         "value": "VST3",
